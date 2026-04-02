@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background_registrasi1"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:textSize="30dp"
+        android:text="REGISTRASI"
+        android:fontFamily="caveat_font"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        />
+
+    <EditText
+        android:id="@+id/etNama"
+        android:layout_width="325dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center"
+        android:ems="10"
+        android:inputType="text"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:hint="Masukkan Nama" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="325dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center"
+        android:ems="10"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:hint="Masukkan @Email"
+        android:inputType="textEmailAddress" />
+
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="325dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center"
+        android:ems="10"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:hint="Masukkan Password"
+        android:inputType="textPassword" />
+
+
+    <EditText
+        android:id="@+id/etConfirmPassword"
+        android:layout_width="325dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center"
+        android:ems="10"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:hint="Konfirmasi Password"
+        android:inputType="textPassword" />
+
+    <RadioGroup
+        android:id="@+id/rgGender"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/radioButton3"
+            android:layout_width="147dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:layout_marginStart="50dp"
+            android:layout_marginBottom="-48dp"
+            android:textColor="@color/white"
+            app:buttonTint="@color/white"
+            android:text="Laki Laki" />
+
+        <RadioButton
+            android:id="@+id/radioButton4"
+            android:layout_width="147dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="200dp"
+            android:layout_marginEnd="50dp"
+            android:textColor="@color/white"
+            app:buttonTint="@color/white"
+            android:text="Perempuan" />
+
+    </RadioGroup>
+
+    <CheckBox
+        android:id="@+id/cbOlahraga"
+        android:layout_width="147dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="50dp"
+        android:textColor="@color/white"
+        app:buttonTint="@color/white"
+        android:text="Olahraga" />
+
+    <CheckBox
+        android:id="@+id/cbMemasak"
+        android:layout_width="147dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="200dp"
+        android:layout_marginTop="-50dp"
+        android:textColor="@color/white"
+        app:buttonTint="@color/white"
+        android:text="Memasak" />
+
+    <CheckBox
+        android:id="@+id/cbMembaca"
+        android:layout_width="147dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="50dp"
+        android:textColor="@color/white"
+        app:buttonTint="@color/white"
+        android:text="Membaca" />
+
+    <CheckBox
+        android:id="@+id/cbNgegame"
+        android:layout_width="147dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="200dp"
+        android:layout_marginTop="-50dp"
+        android:textColor="@color/white"
+        app:buttonTint="@color/white"
+        android:text="Ngegame" />
+
+    <CheckBox
+        android:id="@+id/cbLainnya"
+        android:layout_width="147dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="120dp"
+        android:textColor="@color/white"
+        app:buttonTint="@color/white"
+        android:text="Lainnya" />
+
+    <Button
+        android:id="@+id/btnDaftar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        app:backgroundTint="@color/white"
+        android:textColor="@color/black"
+        app:cornerRadius="20dp"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        android:textStyle="bold"
+        android:text="DAFTAR" />
+
+</LinearLayout>
